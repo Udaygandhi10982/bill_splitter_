@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}My Bills{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <h1 class="mb-4">My Bills</h1>
+        
+        {% if bills %}
+            <div class="row">
+                {% for bill in bills %}
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <h5 class="card-title mb-0">{{ bill.title }}</h5>
+                            <span class="badge {% if bill.split_method == 'equal' %}bg-primary{% else %}bg-info{% endif %}">
+                                {{ bill.split_method|capitalize }}
+                            </span>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Total:</strong> ${{ "%.2f"|format(bill.total_amount) }}</p>
+                            <p><strong>Date:</strong> {{ bill.created_at.strftime('%Y-%m-%d %H:%M') }}</p>
+                            <p><strong>Items:</strong> {{ bill.items|length }}</p>
+                            <p><strong>Participants:</strong> {{ bill.participants|length }}</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="{{ url_for('view_bill', bill_id=bill.id) }}" class="btn btn-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="alert alert-info">
+                <p>You haven't saved any bills yet.</p>
+                <a href="{{ url_for('bill_splitter') }}" class="btn btn-primary mt-2">Create a Bill</a>
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

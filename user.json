@@ -1,0 +1,14 @@
+{
+    "admin": {
+      "password": "pbkdf2:sha256:150000$PBZR3xFR$88f93456a5b0aba2ef0f57dbb8aa071c9d5645ddce35ccca3790f10420d369f1",
+      "email": "admin@example.com"
+    },
+    "john": {
+      "password": "pbkdf2:sha256:150000$TxJCMpTL$cfc1e5d18945a767fa6233da058561fae03dd5f8b37dcc5aaa5e2fdc8364dfdf",
+      "email": "john@example.com"
+    },
+    "jane": {
+      "password": "pbkdf2:sha256:150000$LCWb3m2K$af49fb85a3e3d588ff40eea10dbf51ebbae741733d2c2c797a45a2e4d4bd3bfc",
+      "email": "jane@example.com"
+    }
+  }

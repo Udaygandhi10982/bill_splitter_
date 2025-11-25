@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}Cuisine Guide{% endblock %}
+
+{% block content %}
+<section class="py-4">
+    <div class="container cuisine-search-container">
+        <h1 class="text-center mb-4">Cuisine Knowledge Guide</h1>
+        
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+                <h4 class="mb-3">Discover Culinary Traditions</h4>
+                <p>Ask about any cuisine from around the world, and our AI will provide you with detailed information about its history, popular dishes, ingredients, cooking techniques, and cultural significance.</p>
+                
+                <div class="mt-4 mb-3">
+                    <h5>Example Questions:</h5>
+                    <div class="row">
+                        <div class="col-md-4 mb-2">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <p class="mb-0 text-center">"Tell me about Italian cuisine"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-2">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <p class="mb-0 text-center">"What is Ethiopian food like?"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-2">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <p class="mb-0 text-center">"Describe Japanese sushi traditions"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card shadow-sm">
+            <div class="card-header">
+                <h4 class="mb-0">Cuisine Chatbot</h4>
+            </div>
+            <div class="card-body p-4">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message bot-message">
+                            Hello! I'm your cuisine guide. Ask me about any cuisine from around the world, and I'll share my knowledge with you!
+                        </div>
+                    </div>
+                    <form id="chat-form" class="chat-input-container">
+                        <input type="text" id="chat-input" class="form-control chat-input" placeholder="Type your question here..." autocomplete="off">
+                        <button type="submit" class="btn btn-primary chat-send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

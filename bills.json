@@ -1,0 +1,36 @@
+[
+    {
+      "date": "2025-04-25 19:30:45",
+      "amount": 1550.0,
+      "people": ["Raj", "Priya", "Amit"],
+      "items": [
+        {"name": "Pizza", "cost": 450.0, "assigned_to": ""},
+        {"name": "Pasta", "cost": 350.0, "assigned_to": "Priya"},
+        {"name": "Salad", "cost": 200.0, "assigned_to": "Amit"},
+        {"name": "Drinks", "cost": 300.0, "assigned_to": ""},
+        {"name": "Dessert", "cost": 250.0, "assigned_to": "Raj"}
+      ],
+      "split": {
+        "Raj": 566.67,
+        "Priya": 500.0,
+        "Amit": 483.33
+      },
+      "user": "admin"
+    },
+    {
+      "date": "2025-04-24 13:15:22",
+      "amount": 800.0,
+      "people": ["Rahul", "Sneha"],
+      "items": [
+        {"name": "Burger", "cost": 250.0, "assigned_to": "Rahul"},
+        {"name": "Fries", "cost": 150.0, "assigned_to": ""},
+        {"name": "Ice Cream", "cost": 100.0, "assigned_to": "Sneha"},
+        {"name": "Coffee", "cost": 300.0, "assigned_to": ""}
+      ],
+      "split": {
+        "Rahul": 425.0,
+        "Sneha": 375.0
+      },
+      "user": "john"
+    }
+  ]

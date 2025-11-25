@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-sm">
+                    <div class="card-body p-5">
+                        <h1 class="card-title text-center mb-4">About BillSplit AI</h1>
+                        
+                        <p class="lead mb-4">BillSplit AI is an intelligent application designed to make bill splitting easier and more insightful while providing culinary knowledge at your fingertips.</p>
+                        
+                        <h4 class="mt-5 mb-3">Our Mission</h4>
+                        <p>Our mission is to take the stress out of bill splitting and enhance your dining experience with AI-powered insights. Whether you're dining with friends, family, or colleagues, our app ensures everyone pays their fair share while learning more about the culinary world.</p>
+                        
+                        <h4 class="mt-5 mb-3">Key Features</h4>
+                        <ul class="list-group mb-4">
+                            <li class="list-group-item">
+                                <strong>Smart Bill Splitting</strong>
+                                <p class="mb-0">Split bills equally or by custom percentages with interactive sliders that automatically maintain 100% total.</p>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>AI Price Analysis</strong>
+                                <p class="mb-0">Our AI analyzes your bill items and provides insights on whether you're getting good value for your money.</p>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Cuisine Knowledge Chatbot</strong>
+                                <p class="mb-0">Learn about cuisines from around the world with our intelligent chatbot. Just ask about any cuisine, and get detailed information.</p>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>User-Friendly Interface</strong>
+                                <p class="mb-0">Clean, modern design that's intuitive to use on any device.</p>
+                            </li>
+                        </ul>
+                        
+                        <h4 class="mt-5 mb-3">How It Works</h4>
+                        <p>BillSplit AI uses artificial intelligence to analyze bill items and provide insights while also serving as a culinary knowledge assistant. The app combines:</p>
+                        <ul>
+                            <li>Powerful bill splitting algorithms that ensure fair distribution</li>
+                            <li>AI analysis for value assessment of restaurant items</li>
+                            <li>Natural language processing to answer your cuisine questions</li>
+                        </ul>
+                        
+                        <div class="text-center mt-5">
+                            <a href="{{ url_for('bill_splitter') }}" class="btn btn-primary me-2">Try Bill Splitter</a>
+                            <a href="{{ url_for('cuisine_chatbot') }}" class="btn btn-outline-primary">Explore Cuisines</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
